@@ -10,7 +10,7 @@ import './App.css';
 
 function App() {
   return (
-    <BrowserRouter basename="/izm_ispit_projekt_smb">
+    <BrowserRouter basename="/izm_ispit_smb">
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
