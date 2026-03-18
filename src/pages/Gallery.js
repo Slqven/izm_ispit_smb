@@ -29,9 +29,9 @@ function Gallery() {
   return (
     <div className="gallery-page">
       <div className="container">
-        <h1>Our Gallery</h1>
+        <h1>Naša Galerija</h1>
         <p className="gallery-intro">
-          Explore our collection of beautiful hairstyles and transformations
+          Istražite našu kolekciju prekrasnih frizura i transformacija
         </p>
 
         <div className="gallery-grid">
@@ -43,7 +43,7 @@ function Gallery() {
             >
               <img src={image.src} alt={image.alt} loading="lazy" />
               <div className="gallery-overlay">
-                <span>View</span>
+                <span>Pogledaj</span>
               </div>
             </div>
           ))}

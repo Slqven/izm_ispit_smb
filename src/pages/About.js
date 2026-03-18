@@ -5,81 +5,80 @@ function About() {
   return (
     <div className="about-page">
       <div className="container">
-        <h1>About Us</h1>
+        <h1>O Nama</h1>
         
         <section className="about-intro">
           <p>
-            Welcome to Beauty Salon, where beauty meets expertise. For over 15 years, 
-            we've been dedicated to making our clients look and feel their absolute best.
+            Dobrodošli u Beauty Salon, gdje se ljepota susreće sa stručnošću. Već više od 15 godina 
+            posvećeni smo tome da naši klijenti izgledaju i osjećaju se najbolje.
           </p>
         </section>
 
         <section className="about-story">
-          <h2>Our Story</h2>
+          <h2>Naša Priča</h2>
           <div className="story-content">
             <p>
-              Founded in 2009, Beauty Salon started with a simple vision: to create a 
-              welcoming space where everyone could experience professional beauty services 
-              in a relaxing and luxurious environment.
+              Osnovan 2009. godine, Beauty Salon započeo je s jednostavnom vizijom: stvoriti 
+              prostor dobrodošlice gdje svatko može iskusiti profesionalne usluge ljepote 
+              u opuštajućem i luksuznom okruženju.
             </p>
             <p>
-              What began as a small salon with just three stylists has grown into a 
-              full-service beauty destination, offering everything from haircuts and 
-              coloring to makeup and nail services. Our success is built on our 
-              commitment to excellence, continuous education, and genuine care for 
-              each client who walks through our doors.
+              Ono što je započelo kao mali salon s samo tri stilista preraslo je u 
+              potpunu destinaciju ljepote, nudeći sve od šišanja i bojanja do šminkanja 
+              i usluga za nokte. Naš uspjeh izgrađen je na našoj predanosti izvrsnosti, 
+              kontinuiranoj edukaciji i iskrenoj brizi za svakog klijenta koji prođe kroz naša vrata.
             </p>
           </div>
         </section>
 
         <section className="about-values">
-          <h2>Our Values</h2>
+          <h2>Naše Vrijednosti</h2>
           <div className="values-grid">
             <div className="value-card">
               <div className="value-icon">🌟</div>
-              <h3>Excellence</h3>
-              <p>We strive for perfection in every service we provide, using only the best products and techniques.</p>
+              <h3>Izvrsnost</h3>
+              <p>Težimo savršenstvu u svakoj usluzi koju pružamo, koristeći samo najbolje proizvode i tehnike.</p>
             </div>
             <div className="value-card">
               <div className="value-icon">❤️</div>
-              <h3>Care</h3>
-              <p>Your satisfaction and comfort are our top priorities. We treat every client like family.</p>
+              <h3>Briga</h3>
+              <p>Vaše zadovoljstvo i udobnost su naši glavni prioriteti. Tretiramo svakog klijenta kao obitelj.</p>
             </div>
             <div className="value-card">
               <div className="value-icon">📚</div>
-              <h3>Education</h3>
-              <p>Our team continuously trains in the latest trends and techniques to bring you the best.</p>
+              <h3>Edukacija</h3>
+              <p>Naš tim se kontinuirano educira o najnovijim trendovima i tehnikama kako bi vam pružio najbolje.</p>
             </div>
             <div className="value-card">
               <div className="value-icon">🌱</div>
-              <h3>Sustainability</h3>
-              <p>We're committed to using eco-friendly products and sustainable practices.</p>
+              <h3>Održivost</h3>
+              <p>Posvećeni smo korištenju ekoloških proizvoda i održivih praksi.</p>
             </div>
           </div>
         </section>
 
         <section className="about-team">
-          <h2>Our Team</h2>
+          <h2>Naš Tim</h2>
           <p className="team-intro">
-            Our talented team of stylists and beauty professionals are passionate about 
-            their craft and dedicated to helping you achieve your beauty goals.
+            Naš talentirani tim stilista i profesionalaca ljepote strastveni su prema 
+            svom zanatu i posvećeni pomaganju vam da postignete svoje ciljeve ljepote.
           </p>
           <div className="team-stats">
             <div className="stat">
               <div className="stat-number">15+</div>
-              <div className="stat-label">Years Experience</div>
+              <div className="stat-label">Godina Iskustva</div>
             </div>
             <div className="stat">
               <div className="stat-number">10</div>
-              <div className="stat-label">Expert Stylists</div>
+              <div className="stat-label">Stručnih Stilista</div>
             </div>
             <div className="stat">
               <div className="stat-number">5000+</div>
-              <div className="stat-label">Happy Clients</div>
+              <div className="stat-label">Zadovoljnih Klijenata</div>
             </div>
             <div className="stat">
               <div className="stat-number">100%</div>
-              <div className="stat-label">Satisfaction</div>
+              <div className="stat-label">Zadovoljstvo</div>
             </div>
           </div>
         </section>

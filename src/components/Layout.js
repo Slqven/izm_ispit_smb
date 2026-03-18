@@ -10,11 +10,11 @@ function Layout() {
           <nav className="nav">
             <Link to="/" className="logo">Beauty Salon</Link>
             <ul className="nav-menu">
-              <li><Link to="/">Home</Link></li>
-              <li><Link to="/gallery">Gallery</Link></li>
-              <li><Link to="/services">Services</Link></li>
-              <li><Link to="/about">About</Link></li>
-              <li><Link to="/contact">Contact</Link></li>
+              <li><Link to="/">Početna</Link></li>
+              <li><Link to="/gallery">Galerija</Link></li>
+              <li><Link to="/services">Usluge</Link></li>
+              <li><Link to="/about">O Nama</Link></li>
+              <li><Link to="/contact">Kontakt</Link></li>
             </ul>
           </nav>
         </div>
@@ -26,7 +26,7 @@ function Layout() {
       
       <footer className="footer">
         <div className="container">
-          <p>&copy; 2024 Beauty Salon. All rights reserved.</p>
+          <p>&copy; 2024 Beauty Salon. Sva prava pridržana.</p>
         </div>
       </footer>
     </div>

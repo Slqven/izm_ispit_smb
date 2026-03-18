@@ -6,44 +6,44 @@ function Services() {
   const services = [
     {
       id: 1,
-      title: 'Haircut & Styling',
-      description: 'Professional haircuts and styling for all hair types. Our expert stylists will create the perfect look for you.',
-      price: 'From $45',
+      title: 'Šišanje i Stiliziranje',
+      description: 'Profesionalno šišanje i stiliziranje za sve tipove kose. Naši stručni stilisti stvorit će savršen izgled za vas.',
+      price: 'Od 300 kn',
       icon: '✂️'
     },
     {
       id: 2,
-      title: 'Hair Coloring',
-      description: 'Full color, highlights, balayage, and ombre. Transform your look with our premium coloring services.',
-      price: 'From $80',
+      title: 'Bojanje Kose',
+      description: 'Potpuno bojanje, pramenovi, balayage i ombre. Transformirajte svoj izgled s našim premium uslugama bojanja.',
+      price: 'Od 600 kn',
       icon: '🎨'
     },
     {
       id: 3,
-      title: 'Hair Treatment',
-      description: 'Deep conditioning, keratin treatment, and hair repair. Restore your hair\'s health and shine.',
-      price: 'From $60',
+      title: 'Tretmani Kose',
+      description: 'Dubinsko kondicioniranje, keratin tretman i obnova kose. Vratite zdravlje i sjaj svojoj kosi.',
+      price: 'Od 450 kn',
       icon: '💆'
     },
     {
       id: 4,
-      title: 'Bridal Services',
-      description: 'Complete bridal packages including hair, makeup, and styling for your special day.',
-      price: 'From $200',
+      title: 'Vjenčane Usluge',
+      description: 'Kompletni vjenčani paketi uključujući kosu, šminku i stiliziranje za vaš poseban dan.',
+      price: 'Od 1500 kn',
       icon: '👰'
     },
     {
       id: 5,
-      title: 'Makeup Services',
-      description: 'Professional makeup for any occasion. From natural to glamorous looks.',
-      price: 'From $50',
+      title: 'Usluge Šminkanja',
+      description: 'Profesionalna šminka za svaku priliku. Od prirodnog do glamuroznog izgleda.',
+      price: 'Od 350 kn',
       icon: '💄'
     },
     {
       id: 6,
-      title: 'Nail Services',
-      description: 'Manicure, pedicure, gel nails, and nail art. Pamper yourself with our nail services.',
-      price: 'From $35',
+      title: 'Usluge Noktiju',
+      description: 'Manikura, pedikura, gel nokti i nail art. Razmazite se s našim uslugama za nokte.',
+      price: 'Od 250 kn',
       icon: '💅'
     }
   ];
@@ -51,9 +51,9 @@ function Services() {
   return (
     <div className="services-page">
       <div className="container">
-        <h1>Our Services</h1>
+        <h1>Naše Usluge</h1>
         <p className="services-intro">
-          Discover our wide range of professional beauty services
+          Otkrijte naš širok spektar profesionalnih usluga ljepote
         </p>
 
         <div className="services-grid">
@@ -63,15 +63,15 @@ function Services() {
               <h3>{service.title}</h3>
               <p>{service.description}</p>
               <div className="service-price">{service.price}</div>
-              <Link to="/contact" className="service-btn">Book Now</Link>
+              <Link to="/contact" className="service-btn">Rezerviraj</Link>
             </div>
           ))}
         </div>
 
         <div className="services-cta">
-          <h2>Not sure which service is right for you?</h2>
-          <p>Contact us for a free consultation and let our experts guide you.</p>
-          <Link to="/contact" className="cta-btn">Schedule Consultation</Link>
+          <h2>Niste sigurni koja usluga je prava za vas?</h2>
+          <p>Kontaktirajte nas za besplatnu konsultaciju i dopustite našim stručnjacima da vas vode.</p>
+          <Link to="/contact" className="cta-btn">Zakažite Konsultaciju</Link>
         </div>
       </div>
     </div>

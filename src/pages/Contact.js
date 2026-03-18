@@ -76,27 +76,27 @@ function Contact() {
   return (
     <div className="contact-page">
       <div className="container">
-        <h1>Contact Us</h1>
+        <h1>Kontaktirajte Nas</h1>
         <p className="contact-intro">
-          Get in touch with us for appointments, inquiries, or just to say hello!
+          Javite nam se za termine, upite ili samo da pozdravite!
         </p>
 
         <div className="contact-content">
           <div className="contact-info">
-            <h2>Visit Us</h2>
+            <h2>Posjetite Nas</h2>
             
             <div className="info-item">
               <div className="info-icon">📍</div>
               <div className="info-text">
-                <h3>Address</h3>
-                <p>123 Beauty Street<br />Zagreb, Croatia 10000</p>
+                <h3>Adresa</h3>
+                <p>Ulica Ljepote 123<br />Zagreb, Hrvatska 10000</p>
               </div>
             </div>
 
             <div className="info-item">
               <div className="info-icon">📞</div>
               <div className="info-text">
-                <h3>Phone</h3>
+                <h3>Telefon</h3>
                 <p>+385 1 234 5678</p>
               </div>
             </div>
@@ -112,18 +112,18 @@ function Contact() {
             <div className="info-item">
               <div className="info-icon">🕐</div>
               <div className="info-text">
-                <h3>Working Hours</h3>
+                <h3>Radno Vrijeme</h3>
                 <p>
-                  Monday - Friday: 9:00 AM - 8:00 PM<br />
-                  Saturday: 9:00 AM - 6:00 PM<br />
-                  Sunday: Closed
+                  Ponedjeljak - Petak: 9:00 - 20:00<br />
+                  Subota: 9:00 - 18:00<br />
+                  Nedjelja: Zatvoreno
                 </p>
               </div>
             </div>
           </div>
 
           <div className="contact-form-container">
-            <h2>Send Us a Message</h2>
+            <h2>Pošaljite Nam Poruku</h2>
             
             {isSubmitted ? (
               <div className="success-message">
@@ -134,7 +134,7 @@ function Contact() {
             ) : (
               <form onSubmit={handleSubmit} className="contact-form">
                 <div className="form-group">
-                  <label htmlFor="name">Name *</label>
+                  <label htmlFor="name">Ime *</label>
                   <input
                     type="text"
                     id="name"
@@ -160,7 +160,7 @@ function Contact() {
                 </div>
 
                 <div className="form-group">
-                  <label htmlFor="phone">Phone</label>
+                  <label htmlFor="phone">Telefon</label>
                   <input
                     type="tel"
                     id="phone"
@@ -172,7 +172,7 @@ function Contact() {
                 </div>
 
                 <div className="form-group">
-                  <label htmlFor="message">Message *</label>
+                  <label htmlFor="message">Poruka *</label>
                   <textarea
                     id="message"
                     name="message"
@@ -189,7 +189,7 @@ function Contact() {
                   className="submit-btn"
                   disabled={isLoading}
                 >
-                  {isLoading ? 'Sending...' : 'Send Message'}
+                  {isLoading ? 'Šaljem...' : 'Pošalji Poruku'}
                 </button>
               </form>
             )}
