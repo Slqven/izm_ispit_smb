@@ -4,6 +4,7 @@
   "private": true,
   "homepage": "https://slqven.github.io/izm_ispit_projekt_smb",
   "dependencies": {
+    "@emailjs/browser": "^4.4.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-router-dom": "^6.20.0",

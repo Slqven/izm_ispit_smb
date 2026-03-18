@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import './Services.css';
 
 function Services() {
@@ -62,7 +63,7 @@ function Services() {
               <h3>{service.title}</h3>
               <p>{service.description}</p>
               <div className="service-price">{service.price}</div>
-              <button className="service-btn">Book Now</button>
+              <Link to="/contact" className="service-btn">Book Now</Link>
             </div>
           ))}
         </div>
@@ -70,7 +71,7 @@ function Services() {
         <div className="services-cta">
           <h2>Not sure which service is right for you?</h2>
           <p>Contact us for a free consultation and let our experts guide you.</p>
-          <button className="cta-btn">Schedule Consultation</button>
+          <Link to="/contact" className="cta-btn">Schedule Consultation</Link>
         </div>
       </div>
     </div>
