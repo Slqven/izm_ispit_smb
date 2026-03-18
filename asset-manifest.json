@@ -1,0 +1,42 @@
+{
+  "files": {
+    "main.css": "/izm_ispit_smb/static/css/main.38665c06.css",
+    "main.js": "/izm_ispit_smb/static/js/main.60a830dd.js",
+    "static/media/salon-bg.png": "/izm_ispit_smb/static/media/salon-bg.358108cfbefb987a0437.png",
+    "static/media/gallery-20.jpg": "/izm_ispit_smb/static/media/gallery-20.557ddc5b2cac79792640.jpg",
+    "static/media/gallery-23.jpg": "/izm_ispit_smb/static/media/gallery-23.7ffefab72769553fc2f9.jpg",
+    "static/media/gallery-25.jpg": "/izm_ispit_smb/static/media/gallery-25.340cbe213c8432109337.jpg",
+    "static/media/gallery-3.jpg": "/izm_ispit_smb/static/media/gallery-3.c103855f2d3e38a65fbe.jpg",
+    "static/media/gallery-15.jpg": "/izm_ispit_smb/static/media/gallery-15.d165773ba7a4b1850522.jpg",
+    "static/media/gallery-5.jpg": "/izm_ispit_smb/static/media/gallery-5.c525b64dcf0fac1900f5.jpg",
+    "static/media/gallery-27.jpg": "/izm_ispit_smb/static/media/gallery-27.e16ada660497617ffab8.jpg",
+    "static/media/gallery-18.jpg": "/izm_ispit_smb/static/media/gallery-18.0f2392e0f9ee8bfae4f5.jpg",
+    "static/media/gallery-13.jpg": "/izm_ispit_smb/static/media/gallery-13.83d74a2cfe1085d99406.jpg",
+    "static/media/gallery-12.jpg": "/izm_ispit_smb/static/media/gallery-12.3fa4cca774cd749f804b.jpg",
+    "static/media/gallery-16.jpg": "/izm_ispit_smb/static/media/gallery-16.a3bb1da5e2aeab21978b.jpg",
+    "static/media/gallery-14.jpg": "/izm_ispit_smb/static/media/gallery-14.65ca329cbd52164912a3.jpg",
+    "static/media/gallery-11.jpg": "/izm_ispit_smb/static/media/gallery-11.4e4036230ea55f39a60c.jpg",
+    "static/media/gallery-28.jpg": "/izm_ispit_smb/static/media/gallery-28.34f9a612b4dd8b128cb9.jpg",
+    "static/media/gallery-2.jpg": "/izm_ispit_smb/static/media/gallery-2.4c7d15569005379ed7f0.jpg",
+    "static/media/gallery-6.jpg": "/izm_ispit_smb/static/media/gallery-6.c357bdd1f3faf598da30.jpg",
+    "static/media/gallery-24.jpg": "/izm_ispit_smb/static/media/gallery-24.4e47fe4c09a3eeae43f0.jpg",
+    "static/media/gallery-4.jpg": "/izm_ispit_smb/static/media/gallery-4.10da7cf947dd854bccb3.jpg",
+    "static/media/gallery-1.jpg": "/izm_ispit_smb/static/media/gallery-1.1308413201e19bb24511.jpg",
+    "static/media/gallery-21.jpg": "/izm_ispit_smb/static/media/gallery-21.4da2ebe9685b332ac798.jpg",
+    "static/media/gallery-26.jpg": "/izm_ispit_smb/static/media/gallery-26.509a6f831c1a984ddbf8.jpg",
+    "static/media/gallery-10.jpg": "/izm_ispit_smb/static/media/gallery-10.e5f83cf390d645c64aa9.jpg",
+    "static/media/gallery-22.jpg": "/izm_ispit_smb/static/media/gallery-22.5c246d0a960cef02cf2a.jpg",
+    "static/media/gallery-7.jpg": "/izm_ispit_smb/static/media/gallery-7.5ef807ecabd5b8722a2d.jpg",
+    "static/media/gallery-9.jpg": "/izm_ispit_smb/static/media/gallery-9.0413d026d2a9385035e6.jpg",
+    "static/media/gallery-17.jpg": "/izm_ispit_smb/static/media/gallery-17.1cef4da2c3dd74f3c374.jpg",
+    "static/media/gallery-8.jpg": "/izm_ispit_smb/static/media/gallery-8.7d214a8829c1a3143df7.jpg",
+    "static/media/gallery-19.jpg": "/izm_ispit_smb/static/media/gallery-19.6a7dc445aff1ca1340ea.jpg",
+    "index.html": "/izm_ispit_smb/index.html",
+    "main.38665c06.css.map": "/izm_ispit_smb/static/css/main.38665c06.css.map",
+    "main.60a830dd.js.map": "/izm_ispit_smb/static/js/main.60a830dd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.38665c06.css",
+    "static/js/main.60a830dd.js"
+  ]
+}
