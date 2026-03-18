@@ -9,7 +9,7 @@
 
 **Moderna, responzivna web aplikacija za beauty salon**
 
-[Live Demo](https://slqven.github.io/izm_ispit_projekt_smb/) | [GitHub Repo](https://github.com/Slqven/izm_ispit_projekt_smb)
+[Live Demo](https://slqven.github.io/izm_ispit_smb/) | [GitHub Repo](https://github.com/Slqven/izm_ispit_smb.git)
 
 </div>
 
@@ -21,8 +21,8 @@ Ovaj projekt sam radio kao dio ispita, s ciljem da napravim moderniju web aplika
 
 Radi se o jednostavnoj **SPA (Single Page Application)** aplikaciji za beauty salon.
 
-Live demo: https://slqven.github.io/izm_ispit_projekt_smb/  
-GitHub: https://github.com/Slqven/izm_ispit_projekt_smb  
+Live demo: https://slqven.github.io/izm_ispit_smb/  
+GitHub: https://github.com/Slqven/izm_ispit_smb.git  
 
 ---
 
@@ -96,7 +96,7 @@ Time je kod pregledniji i lakši za održavanje.
 ## Pokretanje projekta
 
 ```bash
-git clone https://github.com/Slqven/izm_ispit_projekt_smb.git
+git clone https://slqven.github.io/izm_ispit_smb/
 cd izm_ispit_projekt_smb
 npm install
 npm start
